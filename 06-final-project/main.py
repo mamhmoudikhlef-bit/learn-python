@@ -1,24 +1,34 @@
 while True:
-    op = input("Enter operation (+, -, *, /) or 'q' to quit: ").strip().lower()
+    print("\n1. Add (+)")
+    print("2. Subtract (-)")
+    print("3. Multiply (*)")
+    print("4. Divide (/)")
+    print("0. Exit")
 
-    if op in ("q", "quit", "exit"):
-        print("Goodbye!")
+    choice = input("Choose an option (0-4): ").strip().lower()
+
+    if choice in ("0", "q", "quit", "exit"):
+        print("Exiting calculator.")
         break
 
-    if op not in ("+", "-", "*", "/"):
-        print("Invalid operation")
+    if choice not in ("1", "2", "3", "4"):
+        print("Invalid option. Please choose from 0 to 4.")
         continue
 
-    a = float(input("Enter first number: "))
-    b = float(input("Enter second number: "))
+    try:
+        a = float(input("Enter first number: "))
+        b = float(input("Enter second number: "))
+    except ValueError:
+        print("Invalid number.")
+        continue
 
-    if op == "+":
+    if choice == "1":
         print("Result:", a + b)
-    elif op == "-":
+    elif choice == "2":
         print("Result:", a - b)
-    elif op == "*":
+    elif choice == "3":
         print("Result:", a * b)
-    elif op == "/":
+    elif choice == "4":
         if b == 0:
             print("Cannot divide by zero")
         else:
