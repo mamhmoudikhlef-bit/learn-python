@@ -1,5 +1,5 @@
-a = float(input("Enter first number: "))
-b = float(input("Enter second number: "))
+a = float(input("Enter the first number: "))
+b = float(input("Enter the second number: "))
 
 print("Sum:", a + b)
 print("Difference:", a - b)
