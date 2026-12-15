@@ -1,4 +1,4 @@
-number = float(input("Enter a number: "))
+number = int(input("Enter a number: "))
 
 if number > 0:
-    print("Positive")
+    print("The number is positive.")
