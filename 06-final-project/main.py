@@ -1,8 +1,8 @@
 while True:
-    print("\nChoose an operation: +, -, *, / (or q to quit)")
-    op = input("Operation: ").strip()
+    op = input("Enter operation (+, -, *, /) or 'q' to quit: ").strip().lower()
 
-    if op == "q":
+    if op in ("q", "quit", "exit"):
+        print("Goodbye!")
         break
 
     if op not in ("+", "-", "*", "/"):
